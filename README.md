@@ -1,12 +1,15 @@
 
 # Blog API Documentation
 
+## Repository
+**Git Repository**: https://github.com/hels237/gestion-d-un-blog.git
+
 ## Overview
 This API provides endpoints for managing blog articles and comments. Users can create, retrieve, update, and delete articles, as well as add comments to articles.
 
 ## Base URL
 ```
-http://localhost:8083/api/articles
+http://localhost:8080
 ```
 
 ---
@@ -153,20 +156,19 @@ Adds a comment to an article.
 ---
 
 ## How to Run the API
-1. Ensure you have Java and Spring Boot installed.
-2. Clone the project repository.
-3. Start the application:
+1. Ensure you have Java 17+ and PostgreSQL installed.
+2. Clone the project repository:
    ```bash
-   mvn spring-boot:run
+   git clone https://github.com/hels237/gestion-d-un-blog.git
    ```
-4. Use Postman or Swagger to test the endpoints.
+3. Configure PostgreSQL database `blogdb` on port 5432.
+4. Start the application:
+   ```bash
+   ./mvnw spring-boot:run
+   ```
+5. Access Swagger UI: http://localhost:8080/swagger-ui.html
+6. Use Postman or Swagger to test the endpoints.
 
----
 
-## Contact
-For any issues or support, reach out to the development team.
 
-{
- 
-  "text": "Great article! Very informative."
-}
+
