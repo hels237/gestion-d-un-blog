@@ -1,0 +1,17 @@
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/BlogApiApplication.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/controller/ArticleController.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/controller/CommentController.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/dto/ArticleRequestDTO.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/dto/ArticleResponseDTO.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/dto/CommentRequestDTO.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/dto/CommentResponseDTO.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/exception/DuplicateResourceException.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/exception/GlobalExceptionHandler.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/model/Article.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/model/Comment.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/repository/ArticleRepository.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/repository/CommentRepository.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/service/ArticleService.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/service/ArticleServiceImpl.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/service/CommentService.java
+/home/hels/projet-48/gestion-d-un-blog/src/main/java/com/k48/blog_api/service/CommentServiceImpl.java
